@@ -147,6 +147,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-tools": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1795911899,
@@ -217,11 +233,11 @@
         "precommit-base": "precommit-base"
       },
       "locked": {
-        "lastModified": 1796130714,
-        "narHash": "sha256-zp9WbznssPmiSASWMI/9aXUHeNWAwBztYDutaP6HeLE=",
+        "lastModified": 1796322473,
+        "narHash": "sha256-V3rI1d+HvP654lXO05zwaI0YqlX6/N3IEi/ozXTlfDA=",
         "owner": "FredSystems",
         "repo": "npm-chck",
-        "rev": "d25cd3fe561bf38ad1c9ccd8f6fe4f915f68122d",
+        "rev": "ab1094c362c629d55d7b4dc5dc9fbd96bcedc4d7",
         "type": "github"
       },
       "original": {
@@ -261,14 +277,15 @@
         "nixpkgs": [
           "nixpkgs"
         ],
+        "nixpkgs-tools": "nixpkgs-tools",
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1796071342,
-        "narHash": "sha256-rK35oF0DXZjC0zfgDmIVE0hVx5zk1lz0TABzVa2BRxk=",
+        "lastModified": 1796328046,
+        "narHash": "sha256-QAkGcNlILWT9tg0yTXbxkMgAvUTIZhuPoFwRMXNlDOc=",
         "owner": "FredSystems",
         "repo": "pre-commit-checks",
-        "rev": "dcdc6d932b89879162333125d8e95cfb5ef6b00c",
+        "rev": "2e3258919399370f383f66f19b339311486810ee",
         "type": "github"
       },
       "original": {
