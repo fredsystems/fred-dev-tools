@@ -249,11 +249,11 @@
         "precommit-base": "precommit-base"
       },
       "locked": {
-        "lastModified": 1797138256,
-        "narHash": "sha256-talp1Pg/amx8wudhlefHlHv580KrL/wy2TkPXDqtAhA=",
+        "lastModified": 1797210394,
+        "narHash": "sha256-WLBq/StC9hwqK3HYRnWhiRNy4OhczW90qfhiZioajzg=",
         "owner": "FredSystems",
         "repo": "npm-chck",
-        "rev": "eccbf6682b2a62b169081346d36b0ef89b2bcbaa",
+        "rev": "65a3198e23dd8839ba29a5dd12495d2133fd9e69",
         "type": "github"
       },
       "original": {
